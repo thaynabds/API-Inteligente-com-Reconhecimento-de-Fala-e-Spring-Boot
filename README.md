@@ -1,3 +1,5 @@
+> 🔗 **Demonstração ao vivo:** https://thaynabdstec.com/orcamento-demo/
+
 # 💜 Budgeting AI — API Inteligente de Orçamento com Spring AI
 
 API REST inteligente para gerenciamento de transações financeiras, construída em Java com Spring Boot e Spring AI. O projeto transforma comandos de voz em texto, permite que a IA interprete a intenção, execute funções reais da aplicação por Tool Calling e produza uma resposta em áudio.
