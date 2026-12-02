@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API de Orçamento · demonstração · thaynabdstec</title>
+<meta name="description" content="Registre gastos e receitas por texto ou voz, veja o saldo e o total por categoria. Versão web desta demonstração da API de orçamento em Java.">
+<link rel="icon" href="icone.webp">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header class="topo"><nav class="nav" aria-label="Menu"><a class="marca" href="https://thaynabdstec.com/"><img src="icone.webp" alt="" width="36" height="36">thaynabdstec</a><a href="https://thaynabdstec.com/#projetos">Projetos</a></nav></header>
+<main id="conteudo" class="demo">
+  <section class="heroi"><div>
+    <p class="papel"><span aria-hidden="true">☕</span> API de Orçamento — transações por voz e texto</p>
+    <p class="chamada">Java 21 · Spring Boot · camadas · versão web desta demonstração</p>
+    <p class="intro">Diga ou escreva um lançamento, como "gastei 50 reais com mercado" ou "recebi 3000 de salário". O orçamento mostra o saldo e o total por categoria. Os dados ficam salvos neste navegador.</p>
+  </div></section>
+
+  <section aria-labelledby="t-lanc">
+    <h2 id="t-lanc"><span aria-hidden="true">🧾</span> Lançar</h2>
+    <div class="demo-form">
+      <label>Lançamento <input id="texto" maxlength="160" placeholder="gastei 50 reais com mercado"></label>
+      <div class="acoes">
+        <button id="registrar" class="botao" type="button">Registrar</button>
+        <button id="microfone" class="botao secundario" type="button">🎤 Falar</button>
+      </div>
+    </div>
+    <p id="msg" class="demo-msg" role="status"></p>
+  </section>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo"><span aria-hidden="true">📊</span> Resumo</h2>
+    <div class="conta">
+      <p>Receitas: <strong id="receitas"></strong></p>
+      <p>Despesas: <strong id="despesas"></strong></p>
+      <p>Saldo: <strong id="saldo" class="destaque-valor"></strong></p>
+    </div>
+    <h3>Por categoria</h3>
+    <ul id="categorias" class="contatos"></ul>
+  </section>
+
+  <section aria-labelledby="t-lista">
+    <h2 id="t-lista"><span aria-hidden="true">📋</span> Lançamentos</h2>
+    <ul id="lista" class="contatos"></ul>
+    <p id="vazio" class="intro">Nenhum lançamento ainda.</p>
+    <button id="zerar" class="botao secundario" type="button">Apagar dados desta demonstração</button>
+  </section>
+</main>
+<footer class="rodape"><p>© 2026 Thayná Batista da Silva · <a href="https://thaynabdstec.com/">Voltar ao portfólio</a></p></footer>
+<script src="app.js" defer></script>
+</body>
+</html>
