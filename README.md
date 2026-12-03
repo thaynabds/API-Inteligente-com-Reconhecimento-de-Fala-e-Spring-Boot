@@ -2,6 +2,8 @@
 
 # 💜 Budgeting AI — API Inteligente de Orçamento com Spring AI
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-5%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 API REST inteligente para gerenciamento de transações financeiras, construída em Java com Spring Boot e Spring AI. O projeto transforma comandos de voz em texto, permite que a IA interprete a intenção, execute funções reais da aplicação por Tool Calling e produza uma resposta em áudio.
 
 > Projeto desenvolvido para o **Bootcamp DIO: Java AI Copilot — 10 de setembro de 2026**.
